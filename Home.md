@@ -1,0 +1,1 @@
+Welcome to the _Data pipelines for processing of CoVid-19 data_ wiki! Here you will find additional information about the data model and datasets published using the pipelines published in the repository.

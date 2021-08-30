@@ -3,11 +3,9 @@
 **Note: the CoVid-19 datasets are continuously updated so check back in this documentation for future changes.**
 
 ## (RDF) CoVid-19 data from the Norwegian Institute of Public Health
-All data in the current version of this dataset are published in English. Data are available currently in RDF format and are continuously updated and published at [this endpoint](https://covid-19-data.sintef.cloud/data/). Additionally data can be accessed via the [GraphDB Workbench](https://graphdb.ontotext.com/documentation/standard/workbench.html) at https://graphdb.sintef.cloud/. To access the workbench please use the following credentials:
-* username: guest
-* password: guest
+All data in the current version of this dataset are published in English. Data are available currently in RDF format and are continuously updated and published at [this endpoint](https://covid-19-data.sintef.cloud/data/). Additionally data can be accessed via the [GraphDB Workbench](https://graphdb.ontotext.com/documentation/standard/workbench.html) at https://graphdb.sintef.cloud/.
 
-_(Note: In order to issue queries and explore the data you need to select the repository named covid-19-data using the menu on the top-left corner)_
+_(Note: In order to issue queries and explore the data you need to select the repository named covid-19-data using the menu on the top-right corner)_
 
 ### Currently available data
 The following describes the currently available data in this dataset by type of measurement.
